@@ -1,6 +1,6 @@
 {
-  "target_date": "2026-12-09",
-  "fetched_at_jst": "2026-12-09 16:20",
+  "target_date": "2026-12-10",
+  "fetched_at_jst": "2026-12-10 06:45",
   "ok": 17,
   "total": 17,
   "items": [
@@ -127,16 +127,16 @@
     {
       "name": "日経平均",
       "code": "N225",
-      "date": "2026-12-09",
+      "date": "2026-12-08",
       "status": "ok",
-      "open": 59556.19,
-      "high": 59657.64,
-      "low": 59111.52,
-      "close": 59354.99,
-      "prev_close": 60012.33,
-      "change": -657.34,
-      "change_pct": -1.1,
-      "volume": null,
+      "open": 59080.78,
+      "high": 60012.33,
+      "low": 58608.7,
+      "close": 60012.33,
+      "prev_close": 59623.36,
+      "change": 388.97,
+      "change_pct": 0.65,
+      "volume": 177700000,
       "source": "Yahoo Finance"
     },
     {
