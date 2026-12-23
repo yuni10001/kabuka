@@ -1,6 +1,6 @@
 {
   "target_date": "2026-12-23",
-  "fetched_at_jst": "2026-12-23 16:20",
+  "fetched_at_jst": "2026-12-23 23:23",
   "ok": 17,
   "total": 17,
   "items": [
@@ -193,9 +193,9 @@
       "high": 413.0,
       "low": 409.1,
       "close": 409.5,
-      "prev_close": 404.3,
-      "change": 5.2,
-      "change_pct": 1.29,
+      "prev_close": 412.3,
+      "change": -2.8,
+      "change_pct": -0.68,
       "volume": 14718730,
       "source": "Yahoo Finance"
     },
@@ -208,9 +208,9 @@
       "high": 37890.0,
       "low": 37210.0,
       "close": 37210.0,
-      "prev_close": 37470.0,
-      "change": -260.0,
-      "change_pct": -0.69,
+      "prev_close": 37530.0,
+      "change": -320.0,
+      "change_pct": -0.85,
       "volume": 116,
       "source": "Yahoo Finance"
     },
@@ -223,9 +223,9 @@
       "high": 49610.0,
       "low": 48970.0,
       "close": 49240.0,
-      "prev_close": 48830.0,
-      "change": 410.0,
-      "change_pct": 0.84,
+      "prev_close": 49380.0,
+      "change": -140.0,
+      "change_pct": -0.28,
       "volume": 176,
       "source": "Yahoo Finance"
     },
@@ -238,9 +238,9 @@
       "high": 39000.0,
       "low": 38660.0,
       "close": 38950.0,
-      "prev_close": 38430.0,
-      "change": 520.0,
-      "change_pct": 1.35,
+      "prev_close": 38920.0,
+      "change": 30.0,
+      "change_pct": 0.08,
       "volume": 40,
       "source": "Yahoo Finance"
     },
@@ -253,9 +253,9 @@
       "high": 43100.0,
       "low": 42890.0,
       "close": 42890.0,
-      "prev_close": 41900.0,
-      "change": 990.0,
-      "change_pct": 2.36,
+      "prev_close": 43040.0,
+      "change": -150.0,
+      "change_pct": -0.35,
       "volume": 237,
       "source": "Yahoo Finance"
     }
