@@ -1,6 +1,6 @@
 {
   "target_date": "2026-12-30",
-  "fetched_at_jst": "2026-12-30 16:20",
+  "fetched_at_jst": "2026-12-30 23:43",
   "ok": 17,
   "total": 17,
   "items": [
@@ -160,7 +160,7 @@
       "date": "2026-12-30",
       "status": "ok",
       "open": 4879.0,
-      "high": 4983.0,
+      "high": 4981.0,
       "low": 4861.0,
       "close": 4923.0,
       "prev_close": 4852.0,
