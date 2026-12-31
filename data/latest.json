@@ -1,6 +1,6 @@
 {
-  "target_date": "2026-12-30",
-  "fetched_at_jst": "2026-12-30 23:59",
+  "target_date": "2026-12-31",
+  "fetched_at_jst": "2026-12-31 16:01",
   "ok": 17,
   "total": 17,
   "items": [
@@ -136,7 +136,7 @@
       "prev_close": 60755.81,
       "change": 304.65,
       "change_pct": 0.5,
-      "volume": null,
+      "volume": 143400000,
       "source": "Yahoo Finance"
     },
     {
@@ -247,16 +247,16 @@
     {
       "name": "TOPIX-17 金融（除く銀行）（ETF 1632）",
       "code": "S17_1632",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "ok",
-      "open": 43750.0,
-      "high": 43800.0,
-      "low": 43490.0,
-      "close": 43780.0,
-      "prev_close": 43580.0,
-      "change": 200.0,
-      "change_pct": 0.46,
-      "volume": 286,
+      "open": 43170.0,
+      "high": 44480.0,
+      "low": 43170.0,
+      "close": 44290.0,
+      "prev_close": 43780.0,
+      "change": 510.0,
+      "change_pct": 1.16,
+      "volume": 428,
       "source": "Yahoo Finance"
     }
   ]
